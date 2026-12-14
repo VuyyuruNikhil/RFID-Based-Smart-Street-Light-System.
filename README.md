@@ -2,7 +2,7 @@
 
 An Arduino Uno project that demonstrates RFID-based control of a street-light indicator. In the Wokwi simulation, an MFRC522 reader detects a presented RFID card or tag and the Arduino switches on an LED connected to digital pin 7.
 
-> **Simulation:** Replace `PASTE_YOUR_WOKWI_LINK_HERE` with the share link from your saved Wokwi project.
+> **Simulation:** Replace `https://wokwi.com/projects/483385668593820673` with the share link from your saved Wokwi project.
 
 ## Project description
 
